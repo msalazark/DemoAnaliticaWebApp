@@ -19,6 +19,14 @@ export function Welcome() {
             />
           </div>
         </header>
+        <div className="text-center max-w-[700px] w-full px-4">
+          <p className="text-lg text-gray-700 dark:text-gray-200">
+            This is a demo app to test GTM tracking with React Router v6. It
+            includes examples of page views, custom events, and more.
+          </p>
+        </div>
+
+        
         <div className="max-w-[300px] w-full space-y-6 px-4">
           <nav className="rounded-3xl border border-gray-200 p-6 dark:border-gray-700 space-y-4">
             <p className="leading-6 text-gray-700 dark:text-gray-200 text-center">

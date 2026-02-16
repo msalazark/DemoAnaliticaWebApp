@@ -9,5 +9,11 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <>
+      <Welcome />
+      <a href="/tracking-demo">Tracking Demo</a>
+    </>
+  );
+
 }
