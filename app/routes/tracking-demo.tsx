@@ -65,8 +65,12 @@ export default function TrackingDemo() {
     alert("Evento add_to_cart enviado al dataLayer");
   };
 
-  const onLeadSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
+  function onLeadSubmit(e: React.FormEvent<HTMLFormElement>) {
+  e.preventDefault();
+
+    const form = e.currentTarget;
+    const email = (form.elements.namedItem("email") as HTMLInputElement)?.value ?? "";
+
     pushDL({
       event: "lead_submit",
       form_name: "demo_lead_form",
@@ -153,7 +157,7 @@ export default function TrackingDemo() {
         <h3>Lead Form</h3>
         <form onSubmit={onLeadSubmit} style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
           <input
-            type="email"
+            type="email" 
             required
             placeholder="tu@mail.com"
             value={email}
